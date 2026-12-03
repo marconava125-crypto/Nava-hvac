@@ -1,0 +1,10 @@
+{
+  "name": "HVAC ENGLISH PRO",
+  "description": "Aprende inglés práctico para manufactura con lecciones interactivas estilo Duolingo, pronunciación en audio y glosario de planta.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
